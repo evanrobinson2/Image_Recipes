@@ -1,0 +1,67 @@
+# AI Assistant Workflow Instructions
+
+**IMPORTANT: Check this file before completing any task.**
+
+## Server Management
+
+1. **Always use `start.sh` to control server operations**
+   - Never manually run Python scripts directly for server management
+   - Use `./start.sh` to start/restart the server
+   - The script handles port conflicts, dependencies, and proper initialization
+
+2. **Automatic Server Restart**
+   - When making changes to backend Python files (especially `src/server.py`, `src/game_engine.py`, or any system files), **automatically restart the server**
+   - Steps:
+     1. Kill existing processes: `lsof -ti:8299 | xargs kill -9 2>/dev/null`
+     2. Restart using: `./start.sh`
+     3. Verify server is running: `curl http://localhost:8299/api/health`
+   - Don't wait for the user to ask - if the change requires a restart, do it automatically
+
+## File Locations
+
+- Server startup script: `./start.sh`
+- Main server code: `src/server.py`
+- Game engine: `src/game_engine.py`
+- Frontend: `index.html`
+
+## Testing Changes
+
+- After restarting the server, verify it's healthy before marking the task complete
+- If the server fails to start, investigate and fix the issue before completing
+
+## Folder Proposal
+
+style-crafter/
+├── .env
+├── .ai_workflow.md
+├── start.sh
+├── requirements.txt
+│
+├── src/
+│   ├── server.py
+│   ├── mdns.py
+│   ├── game_engine.py
+│   ├── ingredients.py
+│   ├── openai_client.py
+│   ├── models.py
+│   ├── utils/
+│   │   ├── sse.py
+│   │   └── image_io.py
+│   └── data/
+│       └── ingredients.json
+│
+├── frontend/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/app.js
+│   ├── js/dragdrop.js
+│   └── js/sse.js
+│
+├── static/
+│   ├── generated/
+│   ├── reference/
+│   └── ui/
+│
+└── tests/
+│
+├── temp // used for throwaway scripts

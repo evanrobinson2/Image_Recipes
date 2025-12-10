@@ -1,0 +1,125 @@
+[
+  {
+    "id": "color_rainbow_pastel",
+    "name": "Rainbow Pastel Colors",
+    "category": "color_palette",
+    "style_injection": "soft pastel rainbow colors with gentle gradients and no harsh contrast"
+  },
+  {
+    "id": "color_candy_neon",
+    "name": "Candy Neon",
+    "category": "color_palette",
+    "style_injection": "bright candy-colored neon accents with playful highlights"
+  },
+  {
+    "id": "color_soft_pink",
+    "name": "Pink Pony Dream",
+    "category": "color_palette",
+    "style_injection": "dominant soft pink and lavender palette, very friendly and cozy"
+  },
+  {
+    "id": "line_cartoon_thick",
+    "name": "Thick Cartoon Outlines",
+    "category": "line_style",
+    "style_injection": "clean thick cartoon outlines, simple shapes, no tiny details"
+  },
+  {
+    "id": "line_sketchy_crayon",
+    "name": "Crayon Sketch",
+    "category": "line_style",
+    "style_injection": "slightly sketchy crayon-like strokes, childlike and hand-drawn"
+  },
+  {
+    "id": "line_smooth_anime",
+    "name": "Smooth Anime Lines",
+    "category": "line_style",
+    "style_injection": "smooth anime-style lineart with soft edges"
+  },
+  {
+    "id": "mood_silly_chaotic",
+    "name": "Super Silly & Zany",
+    "category": "mood_tone",
+    "style_injection": "super playful and zany mood, lots of funny small background details"
+  },
+  {
+    "id": "mood_cozy_safe",
+    "name": "Cozy & Safe",
+    "category": "mood_tone",
+    "style_injection": "cozy, safe, gentle atmosphere, no scary elements"
+  },
+  {
+    "id": "mood_magical_fairy",
+    "name": "Fairy Magic",
+    "category": "mood_tone",
+    "style_injection": "sparkly fairy-tale feeling with magical twinkles and tiny glows"
+  },
+  {
+    "id": "world_cloud_city",
+    "name": "Floating Cloud City",
+    "category": "world_setting",
+    "style_injection": "a cute floating city made of clouds and rainbows"
+  },
+  {
+    "id": "world_pony_meadow",
+    "name": "Pony Meadow",
+    "category": "world_setting",
+    "style_injection": "a grassy meadow with cute ponies, flowers, and butterflies"
+  },
+  {
+    "id": "world_candy_kingdom",
+    "name": "Candy Kingdom",
+    "category": "world_setting",
+    "style_injection": "a candy kingdom with lollipop trees and gumdrop hills"
+  },
+  {
+    "id": "cam_topdown_soft",
+    "name": "Soft Top-Down",
+    "category": "camera_style",
+    "style_injection": "soft top-down view, like looking down into a toy diorama"
+  },
+  {
+    "id": "cam_3q_isometric",
+    "name": "Toy Isometric",
+    "category": "camera_style",
+    "style_injection": "3/4 isometric view, like a toy playset"
+  },
+  {
+    "id": "detail_low_simplified",
+    "name": "Simple Shapes",
+    "category": "detail_level",
+    "style_injection": "very simple shapes so a 5-year-old can understand everything easily"
+  },
+  {
+    "id": "detail_medium_story",
+    "name": "Storybook Details",
+    "category": "detail_level",
+    "style_injection": "storybook-level detail with fun background surprises"
+  },
+  {
+    "id": "safety_kid_friendly",
+    "name": "Kid Friendly",
+    "category": "safety",
+    "style_injection": "absolutely no violence, no fear, fully safe for a 5-year-old"
+  },
+  {
+    "id": "char_chibi_proport",
+    "name": "Chibi Proportions",
+    "category": "character_style",
+    "style_injection": "chibi characters with big heads and tiny bodies"
+  },
+  {
+    "id": "fx_glitter_stars",
+    "name": "Glitter & Stars",
+    "category": "fx",
+    "style_injection": "sparkly glitter with floating hearts and stars"
+  },
+  {
+    "id": "fx_soft_glow",
+    "name": "Soft Glow",
+    "category": "fx",
+    "style_injection": "soft glowing light around the main character"
+  }
+]
+
+
+
